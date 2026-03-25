@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# dotnet tools
+.config/dotnet-tools.json
+
+# Output files
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
